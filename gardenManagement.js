@@ -20,5 +20,5 @@ if (timeOfDay === "evening" || timeOfDay === "night") {
 //Moisture adjustment
 while (soilMoisture < 40) {
   soilMoisture += 5;
+  console.log(soilMoisture);
 }
-console.log(soilMoisture);
